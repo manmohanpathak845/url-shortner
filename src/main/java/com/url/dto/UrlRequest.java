@@ -9,6 +9,6 @@ import lombok.Setter;
 public class UrlRequest {
 	
 	@NotBlank(message = "URL cannot Be Empty")
-	private String OriginalUrl;
+	private String originalUrl;
 
 }
